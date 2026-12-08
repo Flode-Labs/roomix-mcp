@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Flode-Labs/roomix-mcp",
+  "title": "Roomix — Argentina Real Estate Search",
+  "description": "AI real estate search, m² price analytics, collections, and alerts across Argentina portals.",
+  "version": "1.0.0",
+  "websiteUrl": "https://roomix.ai/mcp",
+  "repository": {
+    "url": "https://github.com/Flode-Labs/roomix-mcp",
+    "source": "github",
+    "id": "1487780580"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://roomix.ai/mcp"
+    }
+  ]
+}
