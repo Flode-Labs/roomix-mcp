@@ -5,6 +5,8 @@
 [![Transport](https://img.shields.io/badge/Transport-Streamable%20HTTP-6366f1)](https://roomix.ai/mcp)
 [![Auth](https://img.shields.io/badge/Auth-OAuth%202.1%20%2B%20PKCE-f59e0b)](https://roomix.ai/.well-known/oauth-protected-resource/mcp)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-flode-labs-roomix-mcp-6f8eb594/badge.svg)](https://www.tensorblock.co/mcp/servers/github-flode-labs-roomix-mcp-6f8eb594)
+
 Official remote **Model Context Protocol (MCP)** server for **[Roomix](https://roomix.ai)** — the AI real estate search engine for Argentina (CABA, GBA, Córdoba, Rosario, Mendoza, Mar del Plata, La Plata, and nationwide), aggregating active listings from Argentina's major real estate portals (ZonaProp, Argenprop, Mercado Libre Inmuebles, RE/MAX, Properati, and more) in a single deduplicated index.
 
 > **Entity note:** Roomix (`roomix.ai`), built by **Flode Labs Inc.**, is an Argentine real estate property search and price-analytics platform. It is not affiliated with interior-design, room-staging, or virtual-decoration apps with similar names.
